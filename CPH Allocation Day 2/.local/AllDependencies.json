@@ -28092,7 +28092,11 @@
       "projectName": "CPH Allocation Day 2",
       "projectPath": "C:\\Users\\kl000096\\OneDrive - Defra\\UiPath Working Folder\\RPA-CPH-Assignment-Day-2\\CPH Allocation Day 2\\.local",
       "packagesPath": "C:\\Users\\kl000096\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\kl000096\\OneDrive - Defra\\UiPath Working Folder\\RPA-CPH-Assignment-Day-2\\CPH Allocation Day 2\\.local"
+      "outputPath": "C:\\Users\\kl000096\\OneDrive - Defra\\UiPath Working Folder\\RPA-CPH-Assignment-Day-2\\CPH Allocation Day 2\\.local",
+      "UsingMicrosoftNETSdk": false,
+      "restoreAuditProperties": {
+        "enableAudit": "False"
+      }
     },
     "frameworks": {
       "net8.0-windows7.0": {
